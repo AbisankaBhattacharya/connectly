@@ -1,0 +1,23 @@
+# Node / general
+node_modules/
+dist/
+.tmp/
+.tmp-*
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log*
+.DS_Store
+
+# Env & local configs
+.env
+.env.*
+!.env.example
+
+# Angular
+frontend/.angular/
+frontend/.eslintcache
+
+# Build outputs
+frontend/dist/
+backend/dist/
